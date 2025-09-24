@@ -1,0 +1,14 @@
+type: knights_archers_zombies
+params:
+  max_steps: 200
+  spawn_rate: 10
+  num_archers: 1
+  num_knights: 1
+  max_zombies: 100
+  max_arrows: 10
+  killable_knights: true
+  killable_archers: true
+  visual_obs: true
+  recording_type: gif
+  recording_fps: 20
+  frame_stack: 4

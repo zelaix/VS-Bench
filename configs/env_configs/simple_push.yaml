@@ -1,0 +1,7 @@
+type: simple_push
+params:
+  max_cycles: 500
+  max_steps_per_player: 25
+  built_in_bot: true
+  recording_type: gif
+  recording_fps: 10

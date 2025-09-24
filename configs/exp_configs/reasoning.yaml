@@ -1,0 +1,12 @@
+experiment:
+  name: default
+  seed: 0
+  async_mode: true
+  results_dir: results
+  batch_size: 200
+
+agent:
+  type: prompt_agent
+  params:
+    model: doubao-1-5-ui-tars
+    visual_obs: true

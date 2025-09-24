@@ -1,0 +1,12 @@
+type: ark
+params:
+  name: doubao-1-5-ui-tars
+  version: doubao-1-5-ui-tars-250428
+
+  temperature: 1
+  max_response_tokens: 16384
+  reasoning_model: true
+  max_reasoning_tokens: 16000
+
+  input_price_per_1M_tokens: 0.48
+  output_price_per_1M_tokens: 1.67

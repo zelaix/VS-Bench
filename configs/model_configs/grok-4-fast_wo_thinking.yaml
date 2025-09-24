@@ -1,0 +1,10 @@
+type: openai
+params:
+  name: grok-4-fast_wo_thinking
+  version: grok-4-fast-non-reasoning
+
+  temperature: 1
+  max_response_tokens: 20000
+
+  input_price_per_1M_tokens: 2
+  output_price_per_1M_tokens: 5

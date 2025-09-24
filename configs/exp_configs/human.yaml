@@ -1,0 +1,15 @@
+experiment:
+  name: default
+  async_mode: False
+  results_dir: results_human
+
+user_terminal_path: './human/'
+
+environment:
+  - simple_push:
+      num_episodes: 5
+      seed: 1
+      agents:
+        - type: "human_agent:0"        
+        - type: "builtin_agent"
+

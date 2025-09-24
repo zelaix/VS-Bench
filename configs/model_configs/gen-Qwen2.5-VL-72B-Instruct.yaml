@@ -1,0 +1,7 @@
+type: openai
+params:
+  name: gen-Qwen2.5-VL-72B-Instruct
+  version: qwen2.5-vl-72b-instruct
+
+  temperature: 1
+  max_response_tokens: 32768

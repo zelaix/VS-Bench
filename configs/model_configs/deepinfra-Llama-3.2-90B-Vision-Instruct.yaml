@@ -1,0 +1,7 @@
+type: openai
+params:
+  name: deepinfra-Llama-3.2-90B-Vision-Instruct
+  version: meta-llama/Llama-3.2-90B-Vision-Instruct
+
+  temperature: 1
+  max_response_tokens: 32768

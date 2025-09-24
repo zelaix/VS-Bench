@@ -1,0 +1,25 @@
+# YAPF configuration for Python code formatting
+# Place this file at your repository root so format.sh (yapf) will read it automatically.
+
+[style]
+# ✔ Base everything on Google's Python style guide, then override selected knobs below.
+based_on_style = google
+
+# ── Layout ─────────────────────────────────────────────
+column_limit = 120
+indent_width = 4
+continuation_indent_width = 4
+blank_line_before_nested_class_or_def = true
+
+# ── Wrapping & splitting ──────────────────────────────
+coalesce_brackets = true
+split_complex_comprehension = true
+split_before_logical_operator = true
+split_before_named_assigns = false
+
+# ── Spacing tweaks ────────────────────────────────────
+spaces_around_power_operator = true
+; spaces_around_starred_expression = true
+
+# ── Misc ───────────────────────────────────────────────
+allow_multiline_lambdas = false
