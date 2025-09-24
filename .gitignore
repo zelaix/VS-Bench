@@ -17,4 +17,3 @@ test/
 final_results/
 kuhn_language/
 utils/parquet.py
-user.py
