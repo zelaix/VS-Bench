@@ -1,4 +1,4 @@
-<h1 align="center">VS-Bench: Evaluating VLMs for Strategic Reasoning and Decision-Making in Multi-Agent Environments</h1>
+<h1 align="center">VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments</h1>
 
 <p align="center">
   <a href="https://vs-bench.github.io">Website</a> |
@@ -11,13 +11,7 @@
 
 ![overview_00](https://github.com/user-attachments/assets/63c08d75-808f-481a-951e-1de37a40baa9)
 
-**Overview of the VS-Bench**.  VS-Bench is a multimodal benchmark for evaluating VLMs in multi-agent environments. We evaluate fifteen state-of-the-art models across ten vision-grounded environments along three complementary dimensions: 
-
-- (1) offline evaluation of perception through state cognition, 
-
-- (2) offline evaluation of strategic reasoning via next-action prediction accuracy
-
-- (3) online evaluation of decision-making using normalized episode return.
+We introduce **VS-Bench**, a multimodal benchmark that evaluates VLMs for strategic abilities in multi-agent environments. **VS-Bench** comprises ten vision-grounded environments that cover cooperative, competitive, and mixed-motive interactions. The performance of VLM agents is evaluated across three dimensions: **perception** measured by element recognition accuracy; **strategic reasoning** measured by next-action prediction accuracy; and **decision-making** measured by normalized episode return. Extensive experiments on fifteen leading VLMs show that, although current models exhibit strong perception abilities, there remains a significant gap to optimal performance in reasoning and decision-making, with the best-performing model attaining 46.6% prediction accuracy and 31.4% normalized return.
 
 
 ## 📦 Installation
